@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <!-- hand-drawn photo strip: wobbly ink outlines, three frames with little doodled people -->
+  <g transform="rotate(-9 32 33)" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M20.6 5.4 C27 4.7 37.2 5.6 43.7 4.9 C44.4 20 43.3 40.5 44.2 59.6 C37.4 60.3 27.6 59.2 20.1 59.9 C19.6 44 20.8 23.8 20.6 5.4 Z"
+          fill="#f3e7cb" stroke="#2b2118" stroke-width="2.4"/>
+    <g fill="#2b2118" stroke="#2b2118" stroke-width="1.2">
+      <path d="M24.4 9.3 C29.1 8.8 35.2 9.4 39.9 8.9 C40.2 13.1 39.7 18 40 22 C35.1 22.4 29 21.8 24.1 22.2 C23.8 18 24.5 13.2 24.4 9.3 Z"/>
+      <path d="M24.2 25.3 C29 24.9 35.1 25.5 40 25.1 C40.3 29.1 39.8 34.1 40.1 37.9 C35.2 38.3 29.1 37.7 24.3 38.1 C23.9 34.1 24.4 29.2 24.2 25.3 Z"/>
+      <path d="M24.5 41.1 C29.2 40.7 35 41.3 39.8 40.9 C40.1 45 39.7 50.1 40 54 C35.1 54.4 29 53.8 24.1 54.2 C23.8 50.1 24.4 45.1 24.5 41.1 Z"/>
+    </g>
+    <g fill="none" stroke="#f3e7cb" stroke-width="1.4">
+      <circle cx="32.2" cy="14.4" r="2.6"/>
+      <path d="M27.4 21.4 C28.6 18.6 35.8 18.4 37 21.3"/>
+      <circle cx="31.6" cy="30.6" r="2.6"/>
+      <path d="M26.9 37.4 C28.1 34.7 35.2 34.5 36.5 37.3"/>
+      <circle cx="32.4" cy="46.5" r="2.6"/>
+      <path d="M27.7 53.5 C28.9 50.8 36 50.6 37.2 53.4"/>
+    </g>
+  </g>
+  <!-- little gold sparkle -->
+  <path d="M51.5 6.5 C52.1 10.6 52.9 11.4 57 12 C52.9 12.6 52.1 13.4 51.5 17.5 C50.9 13.4 50.1 12.6 46 12 C50.1 11.4 50.9 10.6 51.5 6.5 Z"
+        fill="#d4ae62" stroke="#8a6424" stroke-width=".8" stroke-linejoin="round"/>
+</svg>
